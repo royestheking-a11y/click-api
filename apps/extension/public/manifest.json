@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "ClickAPI - Browser Automation to APIs",
+  "version": "1.0.0",
+  "description": "Convert recorded browser workflows into secure, reusable APIs without writing code.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open ClickAPI"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:3000/*", "https://clickapi.app/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["recorder.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

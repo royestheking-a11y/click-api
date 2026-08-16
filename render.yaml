@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: clickapi-backend
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/ping
+    envVars:
+      - key: PORT
+        value: 4000
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "A",
+    "type": "",
+    "id": "menu-button-trigger-0",
+    "className": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textSecondary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorSecondary MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textSecondary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorSecondary MuiButton-disableElevation aurora-1946hin",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Flights"
+  },
+  {
+    "tag": "A",
+    "type": "",
+    "id": "menu-button-trigger-0",
+    "className": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textSecondary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorSecondary MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textSecondary MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorSecondary MuiButton-disableElevation aurora-1946hin",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Flights"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "submit",
+    "id": "",
+    "className": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-disableElevation MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-disableElevation aurora-1ldealv",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Search flights"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "accordion-0",
+    "className": "MuiButtonBase-root MuiAccordionSummary-root aurora-1vz6uwy",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Site quick links"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "accordion-1",
+    "className": "MuiButtonBase-root MuiAccordionSummary-root aurora-1vz6uwy",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Company"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "accordion-2",
+    "className": "MuiButtonBase-root MuiAccordionSummary-root aurora-1vz6uwy",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Extras"
+  },
+  {
+    "tag": "BUTTON",
+    "type": "button",
+    "id": "accordion-3",
+    "className": "MuiButtonBase-root MuiAccordionSummary-root aurora-1vz6uwy",
+    "name": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "text": "Help & support"
+  }
+]

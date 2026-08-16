@@ -1,0 +1,61 @@
+src/index.ts(9,8): error TS2613: Module '"C:/Users/sanju/Downloads/ClickApi Project/server/src/routes/auth.routes"' has no default export. Did you mean to use 'import { authRoutes } from "C:/Users/sanju/Downloads/ClickApi Project/server/src/routes/auth.routes"' instead?
+src/index.ts(10,8): error TS1192: Module '"C:/Users/sanju/Downloads/ClickApi Project/server/src/routes/api.routes"' has no default export.
+src/index.ts(40,20): error TS2304: Cannot find name 'router'.
+src/middleware/auth.middleware.ts(30,32): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/middleware/auth.middleware.ts(64,32): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(19,21): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(67,23): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(69,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(77,34): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(81,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(96,32): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(101,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(133,25): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(163,25): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(167,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(178,14): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(184,26): error TS7030: Not all code paths return a value.
+src/routes/api.routes.ts(188,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/api.routes.ts(192,17): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/billing.routes.ts(5,10): error TS2305: Module '"../middleware/auth.middleware"' has no exported member 'requireAuth'.
+src/routes/billing.routes.ts(49,38): error TS7030: Not all code paths return a value.
+src/routes/marketplace.routes.ts(5,10): error TS2305: Module '"../middleware/auth.middleware"' has no exported member 'requireAuth'.
+src/routes/marketplace.routes.ts(28,33): error TS7030: Not all code paths return a value.
+src/routes/marketplace.routes.ts(48,38): error TS7030: Not all code paths return a value.
+src/routes/marketplace.routes.ts(93,38): error TS7030: Not all code paths return a value.
+src/routes/recording.routes.ts(19,27): error TS7030: Not all code paths return a value.
+src/routes/recording.routes.ts(55,29): error TS7030: Not all code paths return a value.
+src/routes/recording.routes.ts(57,38): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/recording.routes.ts(58,35): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/recording.routes.ts(68,38): error TS7030: Not all code paths return a value.
+src/routes/recording.routes.ts(70,35): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/recording.routes.ts(86,18): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/recording.routes.ts(93,23): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/routes/recording.routes.ts(94,21): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/services/execution.service.ts(56,11): error TS2375: Type '{ id: `${string}-${string}-${string}-${string}-${string}`; apiId: string; userId: string; status: "failed" | "success"; requestBody: Record<string, unknown>; responseCode: number; responseBody: Record<string, unknown> | undefined; errorMessage: string | undefined; durationMs: number; createdAt: string; }' is not assignable to type 'ApiExecutionLog' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'responseBody' are incompatible.
+    Type 'Record<string, unknown> | undefined' is not assignable to type 'Record<string, unknown>'.
+      Type 'undefined' is not assignable to type 'Record<string, unknown>'.
+src/services/execution.service.ts(86,5): error TS2375: Type '{ totalExecutions: number; successfulRuns: number; failedRuns: number; averageExecutionTimeMs: number; lastExecutionAt: string | undefined; }' is not assignable to type 'ApiMetrics' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'lastExecutionAt' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
